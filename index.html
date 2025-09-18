@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment Leadership Drag & Drop Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Assessment Leadership Drag & Drop Game</h1>
+  <p>Drag each statement into the correct category. Get instant feedback and retry if needed!</p>
+  <div id="categories">
+    <div class="category" data-category="Technical Leadership">
+      <h2>Technical Leadership</h2>
+      <div class="dropzone" id="technical-drop"></div>
+    </div>
+    <div class="category" data-category="Tactical Leadership">
+      <h2>Tactical Leadership</h2>
+      <div class="dropzone" id="tactical-drop"></div>
+    </div>
+    <div class="category" data-category="Ethical Leadership">
+      <h2>Ethical Leadership</h2>
+      <div class="dropzone" id="ethical-drop"></div>
+    </div>
+  </div>
+  <div id="statements">
+    <!-- Statements will be injected by JS -->
+  </div>
+  <div id="feedback"></div>
+  <script src="script.js"></script>
+</body>
+</html>
